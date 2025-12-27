@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "@quasar/extras": "^1.17.0",
+    "axios": "^1.13.2",
+    "date-fns": "^4.1.0",
+    "lodash": "^4.17.21",
+    "vue-router": "^4.6.4",
+    "vue3-toastify": "^0.2.8"
+  }
+}
